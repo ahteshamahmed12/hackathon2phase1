@@ -31,7 +31,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+* [ ] **Principle I: Python Command-Line Application** - Is the design centered around a Python CLI?
+* [ ] **Principle II: No External Database** - Does the design avoid external databases in favor of in-memory or file-based storage?
+* [ ] **Principle III: Mandatory Type Hinting** - Does the plan account for the use of type hints in all Python code?
+* [ ] **Principle IV: Professional CLI User Interface** - Does the design include considerations for a clean, professional, and scannable UI?
+* [ ] **Principle V: Robust Input Handling** - Does the design include robust input validation to prevent crashes from null or empty inputs?
 
 ## Project Structure
 

@@ -1,0 +1,30 @@
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"
+
+[tool.ruff]
+line-length = 88
+select = ["E", "F", "W", "I", "UP"] # E = pycodestyle, F = Pyflakes, W = pyupgrade, I = isort
+
+[tool.ruff.lint]
+# These are the rules we want to enforce.
+select = ["E", "F", "W", "I", "UP"] # E = pycodestyle, F = Pyflakes, W = pyupgrade, I = isort
+
+# Ignore specific rules, if needed
+ignore = []
+
+[tool.ruff.lint.isort]
+known-first-party = ["src"] # Define first-party modules for isort
+
+[tool.mypy]
+ignore_missing_imports = true
+disallow_untyped_defs = true
+# Add other mypy configurations as needed
+# For a CLI app, we might want to disallow final, and ensure no unused imports
+# disallow_any_generics = true
+# no_implicit_reexport = true
+# warn_unused_ignores = true
+# warn_redundant_casts = true
+# warn_unused_configs = true
